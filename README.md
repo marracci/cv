@@ -3,7 +3,7 @@
 _Spatial, Data and Information Systems Advisor based in Washington State, USA_ <br>
 
 
-[Email](mailto:bjmarra@outlook.com) / [LinkedIn](https://www.linkedin.com/in/bjmarraccini/) / [GitHub](https://github.com/marracci/)
+[LinkedIn](https://www.linkedin.com/in/bjmarraccini/) / [GitHub](https://github.com/marracci/)
 
 ## Professional Summary
 I make data accessible and then connect it to use cases that solve customer problems. Spatially, strategically, and in plain language. As a business advisor, I've developed products, services and solutions for energy, satellite imaging, mapping, insurtech, and regulated utilities over the course of my 20+ year career. 
@@ -107,8 +107,9 @@ _Professional_\
 &emsp;AWS Cloud Practitioner -- [AWS](https://aws.amazon.com) _(Apr 2020 - Apr 2023)_<br>
 &emsp;Certified GISP -- [GIS Certification Institute](https://gisci.org) _(Jan 2009 - Jan 2014)_<br>
 &emsp;Certified Floodplain Manager -- [ASFPM](https://floods.org) _(Mar 2004 - Mar 2007)_<br>
+
 _Personal_\
-&emsp;FCC Amateur Radio Technician -- [](https://) _(April 2020)_ <br>
+&emsp;FCC Amateur Radio (General) _(April 2020 to Present)_ <br>
 &emsp;Incident Command System (ICS 100) -- [FEMA](https://fema.gov) _(May 2019)_ <br>
 &emsp;National Incident Management System (NIMS 700) -- [FEMA](https://fema.gov) _(May 2019)_ <br>
 
@@ -128,10 +129,11 @@ Search And Rescue @ [Yakima County Search and Rescue](https://yakimasar.org) _(2
 Communications Director @ [Friends of Berthoud Pass](https://berthoudpass.org) _(2011 - 2015)_
 
 ## Associations and Memberships
-American Avalanche Association ([Link](https://www.americanavalancheassociation.org))\
+American Avalanche Association ([AAA](https://www.americanavalancheassociation.org))\
 American Association of Geographers ([AAG](https://aag.org))\
+North American Cartographic Information Society ([NACIS](https://nacis.org))\
 American Meteorology Society ([AMS](https://www.ametsoc.org))\
-Evergreen Mountain Bike Alliance ([Link](https://evergreenmtb.org))\
+Evergreen Mountain Bike Alliance ([EMBA](https://evergreenmtb.org))\
 Yakima Amateur Radio Club ([W7AQ](https://www.w7aq.com))
   
 ## Personal
